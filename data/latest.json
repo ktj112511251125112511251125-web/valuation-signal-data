@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-11-29T03:05:40.932059+00:00",
+  "updated_at": "2026-11-29T22:16:29.492742+00:00",
   "rates": {
     "us10y": 4.936,
     "us10y_as_of": "2026-11-27",
@@ -20,29 +20,31 @@
     "us10y_change_5d_pp": -0.22,
     "us10y_change_20d_pp": -0.14,
     "curve_10y_2y_pp": 0.326,
-    "dxy": 104.01,
-    "dxy_as_of": "2026-11-27",
-    "dxy_change_5d_pct": 0.1059,
-    "dxy_change_20d_pct": 1.9306,
+    "dxy": 104.035,
+    "dxy_as_of": "2026-11-29",
+    "dxy_change_5d_pct": 0.2167,
+    "dxy_change_20d_pct": 2.1152,
     "vix": 23.81,
     "vix_as_of": "2026-11-27",
     "vix_change_5d_pct": -33.6584,
     "vix_change_20d_pct": 22.6056,
     "stress_signal": "caution",
-    "stress_score": 4,
+    "stress_score": 5,
     "stress_reasons": [
       "10Y >= 4.5%",
       "DXY >= 102",
+      "DXY 20D 상승",
       "VIX >= 20"
     ],
     "judgement": {
-      "level": "caution",
-      "label": "주의",
-      "action": "분할매수 / 추격 자제",
-      "summary": "일부 거시 부담이 존재합니다. 한 번에 진입하기보다 분할매수하고 급등 구간 추격은 자제할 환경입니다.",
+      "level": "defensive",
+      "label": "경계",
+      "action": "신규매수 축소",
+      "summary": "여러 거시 위험 신호가 겹쳐 있습니다. 추격매수보다 신규매수 속도를 낮추는 편이 유리한 환경입니다.",
       "reasons": [
         "10Y >= 4.5%",
         "DXY >= 102",
+        "DXY 20D 상승",
         "VIX >= 20"
       ]
     },
@@ -67,20 +69,20 @@
       "bond_signal": "caution",
       "history_signal": "neutral",
       "judgement": {
-        "level": "caution",
-        "label": "주의",
-        "action": "소액 분할매수 / 추격 자제",
-        "summary": "매수는 가능하지만 안전마진이 크지 않습니다. 급등 추격보다 소액 분할 접근이 적합한 구간입니다.",
-        "decision_score": 5,
-        "market_score": 4,
+        "level": "defensive",
+        "label": "경계",
+        "action": "신규매수 축소",
+        "summary": "시장 환경 또는 밸류에이션 부담이 높습니다. 기존 적립은 유지하더라도 신규매수 속도를 낮출 구간입니다.",
+        "decision_score": 6,
+        "market_score": 5,
         "valuation_score": 1,
         "reasons": [
-          "시장 스트레스 4점 (caution)",
+          "시장 스트레스 5점 (caution)",
           "채권 대비: 밸류에이션 부담",
           "과거 대비: 중립 밸류에이션",
           "10Y >= 4.5%",
           "DXY >= 102",
-          "VIX >= 20"
+          "DXY 20D 상승"
         ],
         "note": "규칙 기반 참고 판단이며 개인별 매수/매도 추천이 아닙니다."
       }
@@ -102,16 +104,16 @@
         "label": "경계",
         "action": "신규매수 축소",
         "summary": "시장 환경 또는 밸류에이션 부담이 높습니다. 기존 적립은 유지하더라도 신규매수 속도를 낮출 구간입니다.",
-        "decision_score": 6,
-        "market_score": 4,
+        "decision_score": 7,
+        "market_score": 5,
         "valuation_score": 2,
         "reasons": [
-          "시장 스트레스 4점 (caution)",
+          "시장 스트레스 5점 (caution)",
           "채권 대비: 밸류에이션 부담",
           "과거 대비: 밸류에이션 부담",
           "10Y >= 4.5%",
           "DXY >= 102",
-          "VIX >= 20"
+          "DXY 20D 상승"
         ],
         "note": "규칙 기반 참고 판단이며 개인별 매수/매도 추천이 아닙니다."
       }
