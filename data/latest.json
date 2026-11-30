@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-11-29T22:16:29.492742+00:00",
+  "updated_at": "2026-11-30T03:31:24.237640+00:00",
   "rates": {
     "us10y": 4.936,
     "us10y_as_of": "2026-11-27",
@@ -20,10 +20,10 @@
     "us10y_change_5d_pp": -0.22,
     "us10y_change_20d_pp": -0.14,
     "curve_10y_2y_pp": 0.326,
-    "dxy": 104.035,
+    "dxy": 104.181,
     "dxy_as_of": "2026-11-29",
-    "dxy_change_5d_pct": 0.2167,
-    "dxy_change_20d_pct": 2.1152,
+    "dxy_change_5d_pct": 0.3574,
+    "dxy_change_20d_pct": 2.2585,
     "vix": 23.81,
     "vix_as_of": "2026-11-27",
     "vix_change_5d_pct": -33.6584,
