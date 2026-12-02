@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-12-01T10:57:46.830977+00:00",
+  "updated_at": "2026-12-02T13:16:36.143231+00:00",
   "rates": {
-    "us10y": 4.923,
-    "us10y_as_of": "2026-11-30",
+    "us10y": 5.054,
+    "us10y_as_of": "2026-12-01",
     "fed_funds_lower": 3.75,
     "fed_funds_upper": 4.0,
     "fed_funds_as_of": "2026-10-28",
@@ -13,28 +13,28 @@
     }
   },
   "market_context": {
-    "us2y": 4.69,
-    "us2y_as_of": "2026-11-27",
-    "us2y_change_5d_pp": -0.07,
-    "us2y_change_20d_pp": 0.02,
-    "us10y_change_5d_pp": -0.1,
-    "us10y_change_20d_pp": -0.11,
-    "curve_10y_2y_pp": 0.233,
-    "dxy": 104.138,
-    "dxy_as_of": "2026-12-01",
-    "dxy_change_5d_pct": -0.1745,
-    "dxy_change_20d_pct": 2.3469,
-    "vix": 20.85,
-    "vix_as_of": "2026-12-01",
-    "vix_change_5d_pct": -20.9029,
-    "vix_change_20d_pct": 0.096,
+    "us2y": 4.74,
+    "us2y_as_of": "2026-11-30",
+    "us2y_change_5d_pp": 0.11,
+    "us2y_change_20d_pp": 0.13,
+    "us10y_change_5d_pp": 0.01,
+    "us10y_change_20d_pp": -0.05,
+    "curve_10y_2y_pp": 0.314,
+    "dxy": 104.793,
+    "dxy_as_of": "2026-12-02",
+    "dxy_change_5d_pct": 0.9469,
+    "dxy_change_20d_pct": 2.8693,
+    "vix": 19.4,
+    "vix_as_of": "2026-12-02",
+    "vix_change_5d_pct": -31.4245,
+    "vix_change_20d_pct": 16.7971,
     "stress_signal": "caution",
     "stress_score": 5,
     "stress_reasons": [
-      "10Y >= 4.5%",
+      "10Y >= 5%",
       "DXY >= 102",
       "DXY 20D 상승",
-      "VIX >= 20"
+      "VIX >= 18"
     ],
     "judgement": {
       "level": "defensive",
@@ -42,10 +42,10 @@
       "action": "신규매수 축소",
       "summary": "여러 거시 위험 신호가 겹쳐 있습니다. 추격매수보다 신규매수 속도를 낮추는 편이 유리한 환경입니다.",
       "reasons": [
-        "10Y >= 4.5%",
+        "10Y >= 5%",
         "DXY >= 102",
         "DXY 20D 상승",
-        "VIX >= 20"
+        "VIX >= 18"
       ]
     },
     "signal_note": "Rule-based market context and action guide; not individualized investment advice",
@@ -59,44 +59,13 @@
     "qqq": {
       "symbol": "QQQ",
       "proxy": "Nasdaq-100",
-      "forward_pe": 22.9,
-      "forward_pe_as_of": "2026-12-01",
+      "forward_pe": 23.38,
+      "forward_pe_as_of": "2026-12-02",
       "forward_pe_source": "Nasdaq-100 consensus Forward P/E (History of Market)",
-      "earnings_yield": 4.3668,
-      "spread_vs_10y": -0.5562,
-      "zscore_5y": -0.4626,
-      "zscore_observations": 392,
-      "bond_signal": "caution",
-      "history_signal": "neutral",
-      "judgement": {
-        "level": "defensive",
-        "label": "경계",
-        "action": "신규매수 축소",
-        "summary": "시장 환경 또는 밸류에이션 부담이 높습니다. 기존 적립은 유지하더라도 신규매수 속도를 낮출 구간입니다.",
-        "decision_score": 6,
-        "market_score": 5,
-        "valuation_score": 1,
-        "reasons": [
-          "시장 스트레스 5점 (caution)",
-          "채권 대비: 밸류에이션 부담",
-          "과거 대비: 중립 밸류에이션",
-          "10Y >= 4.5%",
-          "DXY >= 102",
-          "DXY 20D 상승"
-        ],
-        "note": "규칙 기반 참고 판단이며 개인별 매수/매도 추천이 아닙니다."
-      }
-    },
-    "voo": {
-      "symbol": "VOO",
-      "proxy": "S&P 500",
-      "forward_pe": 24.18,
-      "forward_pe_as_of": "2026-12-01",
-      "forward_pe_source": "S&P 500 consensus Forward P/E (History of Market)",
-      "earnings_yield": 4.1356,
-      "spread_vs_10y": -0.7874,
-      "zscore_5y": -1.1745,
-      "zscore_observations": 438,
+      "earnings_yield": 4.2772,
+      "spread_vs_10y": -0.7768,
+      "zscore_5y": -0.6854,
+      "zscore_observations": 393,
       "bond_signal": "caution",
       "history_signal": "caution",
       "judgement": {
@@ -111,7 +80,38 @@
           "시장 스트레스 5점 (caution)",
           "채권 대비: 밸류에이션 부담",
           "과거 대비: 밸류에이션 부담",
-          "10Y >= 4.5%",
+          "10Y >= 5%",
+          "DXY >= 102",
+          "DXY 20D 상승"
+        ],
+        "note": "규칙 기반 참고 판단이며 개인별 매수/매도 추천이 아닙니다."
+      }
+    },
+    "voo": {
+      "symbol": "VOO",
+      "proxy": "S&P 500",
+      "forward_pe": 24.44,
+      "forward_pe_as_of": "2026-12-02",
+      "forward_pe_source": "S&P 500 consensus Forward P/E (History of Market)",
+      "earnings_yield": 4.0917,
+      "spread_vs_10y": -0.9623,
+      "zscore_5y": -1.3228,
+      "zscore_observations": 439,
+      "bond_signal": "caution",
+      "history_signal": "caution",
+      "judgement": {
+        "level": "defensive",
+        "label": "경계",
+        "action": "신규매수 축소",
+        "summary": "시장 환경 또는 밸류에이션 부담이 높습니다. 기존 적립은 유지하더라도 신규매수 속도를 낮출 구간입니다.",
+        "decision_score": 7,
+        "market_score": 5,
+        "valuation_score": 2,
+        "reasons": [
+          "시장 스트레스 5점 (caution)",
+          "채권 대비: 밸류에이션 부담",
+          "과거 대비: 밸류에이션 부담",
+          "10Y >= 5%",
           "DXY >= 102",
           "DXY 20D 상승"
         ],
