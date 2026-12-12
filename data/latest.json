@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-12-12T07:52:46.231733+00:00",
+  "updated_at": "2026-12-12T11:53:39.828429+00:00",
   "rates": {
     "us10y": 4.883,
     "us10y_as_of": "2026-12-11",
@@ -59,13 +59,13 @@
     "qqq": {
       "symbol": "QQQ",
       "proxy": "Nasdaq-100",
-      "forward_pe": 23.36,
-      "forward_pe_as_of": "2026-12-11",
+      "forward_pe": 23.38,
+      "forward_pe_as_of": "2026-12-12",
       "forward_pe_source": "Nasdaq-100 consensus Forward P/E (History of Market)",
-      "earnings_yield": 4.2808,
-      "spread_vs_10y": -0.6022,
-      "zscore_5y": -0.5207,
-      "zscore_observations": 400,
+      "earnings_yield": 4.2772,
+      "spread_vs_10y": -0.6058,
+      "zscore_5y": -0.5268,
+      "zscore_observations": 401,
       "bond_signal": "caution",
       "history_signal": "caution",
       "judgement": {
@@ -91,12 +91,12 @@
       "symbol": "VOO",
       "proxy": "S&P 500",
       "forward_pe": 24.31,
-      "forward_pe_as_of": "2026-12-11",
+      "forward_pe_as_of": "2026-12-12",
       "forward_pe_source": "S&P 500 consensus Forward P/E (History of Market)",
       "earnings_yield": 4.1135,
       "spread_vs_10y": -0.7695,
-      "zscore_5y": -1.169,
-      "zscore_observations": 445,
+      "zscore_5y": -1.1711,
+      "zscore_observations": 446,
       "bond_signal": "caution",
       "history_signal": "caution",
       "judgement": {
