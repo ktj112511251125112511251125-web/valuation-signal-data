@@ -1,15 +1,15 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-12-14T05:55:43.858971+00:00",
+  "updated_at": "2026-12-14T10:02:17.044968+00:00",
   "rates": {
     "us10y": 4.883,
     "us10y_as_of": "2026-12-11",
     "fed_funds_lower": 4.0,
     "fed_funds_upper": 4.25,
-    "fed_funds_as_of": "2026-12-12",
+    "fed_funds_as_of": "2026-12-13",
     "sources": {
       "us10y": "Yahoo Finance ^TNX",
-      "fed_funds": "Previous successful value"
+      "fed_funds": "FRED DFEDTARL / DFEDTARU"
     }
   },
   "market_context": {
@@ -17,17 +17,17 @@
     "us2y_as_of": "2026-12-10",
     "us2y_change_5d_pp": -0.08,
     "us2y_change_20d_pp": 0.05,
-    "us10y_change_5d_pp": -0.15,
-    "us10y_change_20d_pp": -0.05,
+    "us10y_change_5d_pp": null,
+    "us10y_change_20d_pp": null,
     "curve_10y_2y_pp": 0.103,
-    "dxy": 105.503,
+    "dxy": 105.706,
     "dxy_as_of": "2026-12-14",
-    "dxy_change_5d_pct": 0.8247,
-    "dxy_change_20d_pct": 2.024,
-    "vix": 23.25,
-    "vix_as_of": "2026-12-11",
-    "vix_change_5d_pct": 7.2912,
-    "vix_change_20d_pct": 20.4663,
+    "dxy_change_5d_pct": 1.0187,
+    "dxy_change_20d_pct": 2.2203,
+    "vix": 22.8,
+    "vix_as_of": "2026-12-14",
+    "vix_change_5d_pct": -1.9776,
+    "vix_change_20d_pct": -0.4801,
     "stress_signal": "high_stress",
     "stress_score": 6,
     "stress_reasons": [
@@ -121,7 +121,6 @@
   },
   "warnings": [
     "Federal Reserve target range failed: federal funds target range not found in latest FOMC statement",
-    "FRED Fed Funds target failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=10)",
-    "FRED DGS2 failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=10)"
+    "FRED DGS10 trend failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=10)"
   ]
 }
