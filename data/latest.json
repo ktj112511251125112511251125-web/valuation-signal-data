@@ -1,15 +1,15 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-12-16T22:47:58.624134+00:00",
+  "updated_at": "2026-12-17T02:32:49.504037+00:00",
   "rates": {
-    "us10y": 4.895,
-    "us10y_as_of": "2026-12-16",
+    "us10y": 4.84,
+    "us10y_as_of": "2026-12-15",
     "fed_funds_lower": 4.0,
     "fed_funds_upper": 4.25,
-    "fed_funds_as_of": "2026-12-15",
+    "fed_funds_as_of": "2026-12-16",
     "sources": {
-      "us10y": "Yahoo Finance ^TNX",
-      "fed_funds": "Previous successful value"
+      "us10y": "FRED DGS10",
+      "fed_funds": "FRED DFEDTARL / DFEDTARU"
     }
   },
   "market_context": {
@@ -19,11 +19,11 @@
     "us2y_change_20d_pp": -0.16,
     "us10y_change_5d_pp": -0.17,
     "us10y_change_20d_pp": -0.28,
-    "curve_10y_2y_pp": 0.175,
-    "dxy": 106.564,
+    "curve_10y_2y_pp": 0.12,
+    "dxy": 106.458,
     "dxy_as_of": "2026-12-16",
-    "dxy_change_5d_pct": 1.829,
-    "dxy_change_20d_pct": 2.9703,
+    "dxy_change_5d_pct": 1.7277,
+    "dxy_change_20d_pct": 2.8679,
     "vix": 23.77,
     "vix_as_of": "2026-12-16",
     "vix_change_5d_pct": 14.6647,
@@ -59,13 +59,13 @@
     "qqq": {
       "symbol": "QQQ",
       "proxy": "Nasdaq-100",
-      "forward_pe": 22.11,
-      "forward_pe_as_of": "2026-12-16",
+      "forward_pe": 22.31,
+      "forward_pe_as_of": "2026-12-17",
       "forward_pe_source": "Nasdaq-100 consensus Forward P/E (History of Market)",
-      "earnings_yield": 4.5228,
-      "spread_vs_10y": -0.3722,
-      "zscore_5y": -0.2921,
-      "zscore_observations": 404,
+      "earnings_yield": 4.4823,
+      "spread_vs_10y": -0.3577,
+      "zscore_5y": -0.2796,
+      "zscore_observations": 405,
       "bond_signal": "caution",
       "history_signal": "neutral",
       "judgement": {
@@ -90,13 +90,13 @@
     "voo": {
       "symbol": "VOO",
       "proxy": "S&P 500",
-      "forward_pe": 23.32,
-      "forward_pe_as_of": "2026-12-16",
+      "forward_pe": 23.57,
+      "forward_pe_as_of": "2026-12-17",
       "forward_pe_source": "S&P 500 consensus Forward P/E (History of Market)",
-      "earnings_yield": 4.2882,
-      "spread_vs_10y": -0.6068,
-      "zscore_5y": -1.036,
-      "zscore_observations": 449,
+      "earnings_yield": 4.2427,
+      "spread_vs_10y": -0.5973,
+      "zscore_5y": -1.0298,
+      "zscore_observations": 450,
       "bond_signal": "caution",
       "history_signal": "caution",
       "judgement": {
@@ -120,8 +120,8 @@
     }
   },
   "warnings": [
+    "Yahoo ^TNX failed: Too Many Requests. Rate limited. Try after a while.",
     "Federal Reserve target range failed: federal funds target range not found in latest FOMC statement",
-    "FRED Fed Funds target failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=10)",
     "FRED DGS2 failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=10)"
   ]
 }
