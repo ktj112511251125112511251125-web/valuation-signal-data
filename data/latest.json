@@ -1,33 +1,33 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-12-17T20:00:37.346951+00:00",
+  "updated_at": "2026-12-18T01:32:20.343256+00:00",
   "rates": {
-    "us10y": 4.975,
+    "us10y": 4.971,
     "us10y_as_of": "2026-12-17",
     "fed_funds_lower": 4.0,
     "fed_funds_upper": 4.25,
-    "fed_funds_as_of": "2026-12-16",
+    "fed_funds_as_of": "2026-12-17",
     "sources": {
       "us10y": "Yahoo Finance ^TNX",
-      "fed_funds": "Previous successful value"
+      "fed_funds": "FRED DFEDTARL / DFEDTARU"
     }
   },
   "market_context": {
-    "us2y": 4.67,
-    "us2y_as_of": "2026-12-15",
-    "us2y_change_5d_pp": -0.16,
-    "us2y_change_20d_pp": -0.16,
-    "us10y_change_5d_pp": -0.17,
-    "us10y_change_20d_pp": -0.28,
-    "curve_10y_2y_pp": 0.305,
-    "dxy": 106.064,
+    "us2y": 4.71,
+    "us2y_as_of": "2026-12-16",
+    "us2y_change_5d_pp": -0.07,
+    "us2y_change_20d_pp": -0.09,
+    "us10y_change_5d_pp": -0.02,
+    "us10y_change_20d_pp": -0.2,
+    "curve_10y_2y_pp": 0.261,
+    "dxy": 105.964,
     "dxy_as_of": "2026-12-17",
-    "dxy_change_5d_pct": 0.3729,
-    "dxy_change_20d_pct": 2.1221,
-    "vix": 20.3,
+    "dxy_change_5d_pct": 0.2782,
+    "dxy_change_20d_pct": 2.0258,
+    "vix": 20.38,
     "vix_as_of": "2026-12-17",
-    "vix_change_5d_pct": -22.6077,
-    "vix_change_20d_pct": -28.6217,
+    "vix_change_5d_pct": -22.3027,
+    "vix_change_20d_pct": -28.3404,
     "stress_signal": "high_stress",
     "stress_score": 6,
     "stress_reasons": [
@@ -63,8 +63,8 @@
       "forward_pe_as_of": "2026-12-17",
       "forward_pe_source": "Nasdaq-100 consensus Forward P/E (History of Market)",
       "earnings_yield": 4.5025,
-      "spread_vs_10y": -0.4725,
-      "zscore_5y": -0.3969,
+      "spread_vs_10y": -0.4685,
+      "zscore_5y": -0.3928,
       "zscore_observations": 405,
       "bond_signal": "caution",
       "history_signal": "neutral",
@@ -94,8 +94,8 @@
       "forward_pe_as_of": "2026-12-17",
       "forward_pe_source": "S&P 500 consensus Forward P/E (History of Market)",
       "earnings_yield": 4.279,
-      "spread_vs_10y": -0.696,
-      "zscore_5y": -1.1146,
+      "spread_vs_10y": -0.692,
+      "zscore_5y": -1.1112,
       "zscore_observations": 450,
       "bond_signal": "caution",
       "history_signal": "caution",
@@ -120,7 +120,6 @@
     }
   },
   "warnings": [
-    "Federal Reserve target range failed: federal funds target range not found in latest FOMC statement",
-    "FRED Fed Funds target failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=10)"
+    "Federal Reserve target range failed: federal funds target range not found in latest FOMC statement"
   ]
 }
