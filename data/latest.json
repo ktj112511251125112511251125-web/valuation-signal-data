@@ -1,15 +1,15 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-12-18T01:32:20.343256+00:00",
+  "updated_at": "2026-12-19T01:25:17.745164+00:00",
   "rates": {
-    "us10y": 4.971,
-    "us10y_as_of": "2026-12-17",
+    "us10y": 4.979,
+    "us10y_as_of": "2026-12-18",
     "fed_funds_lower": 4.0,
     "fed_funds_upper": 4.25,
     "fed_funds_as_of": "2026-12-17",
     "sources": {
       "us10y": "Yahoo Finance ^TNX",
-      "fed_funds": "FRED DFEDTARL / DFEDTARU"
+      "fed_funds": "Previous successful value"
     }
   },
   "market_context": {
@@ -17,35 +17,33 @@
     "us2y_as_of": "2026-12-16",
     "us2y_change_5d_pp": -0.07,
     "us2y_change_20d_pp": -0.09,
-    "us10y_change_5d_pp": -0.02,
-    "us10y_change_20d_pp": -0.2,
-    "curve_10y_2y_pp": 0.261,
-    "dxy": 105.964,
-    "dxy_as_of": "2026-12-17",
-    "dxy_change_5d_pct": 0.2782,
-    "dxy_change_20d_pct": 2.0258,
-    "vix": 20.38,
-    "vix_as_of": "2026-12-17",
-    "vix_change_5d_pct": -22.3027,
-    "vix_change_20d_pct": -28.3404,
-    "stress_signal": "high_stress",
-    "stress_score": 6,
+    "us10y_change_5d_pp": 0.06,
+    "us10y_change_20d_pp": -0.08,
+    "curve_10y_2y_pp": 0.269,
+    "dxy": 106.441,
+    "dxy_as_of": "2026-12-18",
+    "dxy_change_5d_pct": 0.8824,
+    "dxy_change_20d_pct": 2.4456,
+    "vix": 17.39,
+    "vix_as_of": "2026-12-18",
+    "vix_change_5d_pct": -25.2043,
+    "vix_change_20d_pct": -51.5464,
+    "stress_signal": "caution",
+    "stress_score": 4,
     "stress_reasons": [
       "10Y >= 4.5%",
       "DXY >= 105",
-      "DXY 20D 상승",
-      "VIX >= 20"
+      "DXY 20D 상승"
     ],
     "judgement": {
-      "level": "high_risk",
-      "label": "위험",
-      "action": "방어",
-      "summary": "금리·달러·변동성 부담이 큰 환경입니다. 신규매수는 보수적으로 접근하고 현금 여력을 우선 확인할 구간입니다.",
+      "level": "caution",
+      "label": "주의",
+      "action": "분할매수 / 추격 자제",
+      "summary": "일부 거시 부담이 존재합니다. 한 번에 진입하기보다 분할매수하고 급등 구간 추격은 자제할 환경입니다.",
       "reasons": [
         "10Y >= 4.5%",
         "DXY >= 105",
-        "DXY 20D 상승",
-        "VIX >= 20"
+        "DXY 20D 상승"
       ]
     },
     "signal_note": "Rule-based market context and action guide; not individualized investment advice",
@@ -59,25 +57,25 @@
     "qqq": {
       "symbol": "QQQ",
       "proxy": "Nasdaq-100",
-      "forward_pe": 22.21,
-      "forward_pe_as_of": "2026-12-17",
+      "forward_pe": 21.73,
+      "forward_pe_as_of": "2026-12-18",
       "forward_pe_source": "Nasdaq-100 consensus Forward P/E (History of Market)",
-      "earnings_yield": 4.5025,
-      "spread_vs_10y": -0.4685,
-      "zscore_5y": -0.3928,
-      "zscore_observations": 405,
+      "earnings_yield": 4.6019,
+      "spread_vs_10y": -0.3771,
+      "zscore_5y": -0.301,
+      "zscore_observations": 406,
       "bond_signal": "caution",
       "history_signal": "neutral",
       "judgement": {
-        "level": "defensive",
-        "label": "경계",
-        "action": "신규매수 축소",
-        "summary": "시장 환경 또는 밸류에이션 부담이 높습니다. 기존 적립은 유지하더라도 신규매수 속도를 낮출 구간입니다.",
-        "decision_score": 7,
-        "market_score": 6,
+        "level": "caution",
+        "label": "주의",
+        "action": "소액 분할매수 / 추격 자제",
+        "summary": "매수는 가능하지만 안전마진이 크지 않습니다. 급등 추격보다 소액 분할 접근이 적합한 구간입니다.",
+        "decision_score": 5,
+        "market_score": 4,
         "valuation_score": 1,
         "reasons": [
-          "시장 스트레스 6점 (high_stress)",
+          "시장 스트레스 4점 (caution)",
           "채권 대비: 밸류에이션 부담",
           "과거 대비: 중립 밸류에이션",
           "10Y >= 4.5%",
@@ -90,25 +88,25 @@
     "voo": {
       "symbol": "VOO",
       "proxy": "S&P 500",
-      "forward_pe": 23.37,
-      "forward_pe_as_of": "2026-12-17",
+      "forward_pe": 22.98,
+      "forward_pe_as_of": "2026-12-18",
       "forward_pe_source": "S&P 500 consensus Forward P/E (History of Market)",
-      "earnings_yield": 4.279,
-      "spread_vs_10y": -0.692,
-      "zscore_5y": -1.1112,
-      "zscore_observations": 450,
+      "earnings_yield": 4.3516,
+      "spread_vs_10y": -0.6274,
+      "zscore_5y": -1.0573,
+      "zscore_observations": 451,
       "bond_signal": "caution",
       "history_signal": "caution",
       "judgement": {
-        "level": "high_risk",
-        "label": "위험",
-        "action": "방어 / 신규매수 최소화",
-        "summary": "거시 위험과 밸류에이션 부담이 동시에 큽니다. 공격적인 신규진입보다 방어와 현금 여력을 우선할 구간입니다.",
-        "decision_score": 8,
-        "market_score": 6,
+        "level": "defensive",
+        "label": "경계",
+        "action": "신규매수 축소",
+        "summary": "시장 환경 또는 밸류에이션 부담이 높습니다. 기존 적립은 유지하더라도 신규매수 속도를 낮출 구간입니다.",
+        "decision_score": 6,
+        "market_score": 4,
         "valuation_score": 2,
         "reasons": [
-          "시장 스트레스 6점 (high_stress)",
+          "시장 스트레스 4점 (caution)",
           "채권 대비: 밸류에이션 부담",
           "과거 대비: 밸류에이션 부담",
           "10Y >= 4.5%",
@@ -120,6 +118,8 @@
     }
   },
   "warnings": [
-    "Federal Reserve target range failed: federal funds target range not found in latest FOMC statement"
+    "Federal Reserve target range failed: federal funds target range not found in latest FOMC statement",
+    "FRED Fed Funds target failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=10)",
+    "FRED DGS2 failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=10)"
   ]
 }
