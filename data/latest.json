@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-12-19T19:20:11.952156+00:00",
+  "updated_at": "2026-12-20T01:06:13.720757+00:00",
   "rates": {
     "us10y": 4.979,
     "us10y_as_of": "2026-12-18",
@@ -62,8 +62,8 @@
       "forward_pe_source": "Nasdaq-100 consensus Forward P/E (History of Market)",
       "earnings_yield": 4.4623,
       "spread_vs_10y": -0.5167,
-      "zscore_5y": -0.4456,
-      "zscore_observations": 407,
+      "zscore_5y": -0.4423,
+      "zscore_observations": 406,
       "bond_signal": "caution",
       "history_signal": "neutral",
       "judgement": {
@@ -93,8 +93,8 @@
       "forward_pe_source": "S&P 500 consensus Forward P/E (History of Market)",
       "earnings_yield": 4.2644,
       "spread_vs_10y": -0.7146,
-      "zscore_5y": -1.1341,
-      "zscore_observations": 452,
+      "zscore_5y": -1.1342,
+      "zscore_observations": 451,
       "bond_signal": "caution",
       "history_signal": "caution",
       "judgement": {
@@ -119,6 +119,7 @@
   },
   "warnings": [
     "Federal Reserve target range failed: federal funds target range not found in latest FOMC statement",
-    "FRED Fed Funds target failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=10)"
+    "FRED Fed Funds target failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=10)",
+    "FRED DGS2 failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=10)"
   ]
 }
