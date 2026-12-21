@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-12-20T19:36:50.901813+00:00",
+  "updated_at": "2026-12-21T01:21:58.899815+00:00",
   "rates": {
     "us10y": 4.979,
     "us10y_as_of": "2026-12-18",
@@ -17,13 +17,13 @@
     "us2y_as_of": "2026-12-17",
     "us2y_change_5d_pp": 0.03,
     "us2y_change_20d_pp": 0.01,
-    "us10y_change_5d_pp": 0.06,
-    "us10y_change_20d_pp": -0.08,
+    "us10y_change_5d_pp": null,
+    "us10y_change_20d_pp": null,
     "curve_10y_2y_pp": 0.169,
-    "dxy": 106.29,
-    "dxy_as_of": "2026-12-18",
-    "dxy_change_5d_pct": 0.7393,
-    "dxy_change_20d_pct": 2.3003,
+    "dxy": 106.275,
+    "dxy_as_of": "2026-12-20",
+    "dxy_change_5d_pct": 0.3352,
+    "dxy_change_20d_pct": 2.3745,
     "vix": 17.39,
     "vix_as_of": "2026-12-18",
     "vix_change_5d_pct": -25.2043,
@@ -119,6 +119,8 @@
   },
   "warnings": [
     "Federal Reserve target range failed: federal funds target range not found in latest FOMC statement",
-    "FRED Fed Funds target failed: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL"
+    "FRED Fed Funds target failed: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL",
+    "FRED DGS2 failed: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
+    "FRED DGS10 trend failed: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
   ]
 }
