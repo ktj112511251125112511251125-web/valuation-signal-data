@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-12-23T20:54:31.756293+00:00",
+  "updated_at": "2026-12-24T02:44:08.978883+00:00",
   "rates": {
     "us10y": 5.028,
     "us10y_as_of": "2026-12-23",
@@ -13,35 +13,37 @@
     }
   },
   "market_context": {
-    "us2y": 4.86,
-    "us2y_as_of": "2026-12-21",
-    "us2y_change_5d_pp": 0.14,
-    "us2y_change_20d_pp": 0.23,
-    "us10y_change_5d_pp": 0.16,
+    "us2y": 4.85,
+    "us2y_as_of": "2026-12-22",
+    "us2y_change_5d_pp": 0.18,
+    "us2y_change_20d_pp": 0.22,
+    "us10y_change_5d_pp": 0.18,
     "us10y_change_20d_pp": 0.1,
-    "curve_10y_2y_pp": 0.168,
-    "dxy": 106.334,
+    "curve_10y_2y_pp": 0.178,
+    "dxy": 106.21,
     "dxy_as_of": "2026-12-23",
-    "dxy_change_5d_pct": 0.5808,
-    "dxy_change_20d_pct": 1.9306,
-    "vix": 15.84,
+    "dxy_change_5d_pct": -0.3845,
+    "dxy_change_20d_pct": 2.3119,
+    "vix": 15.68,
     "vix_as_of": "2026-12-23",
-    "vix_change_5d_pct": -37.6378,
-    "vix_change_20d_pct": -39.909,
+    "vix_change_5d_pct": -34.0345,
+    "vix_change_20d_pct": -44.5741,
     "stress_signal": "caution",
-    "stress_score": 4,
+    "stress_score": 5,
     "stress_reasons": [
       "10Y >= 5%",
-      "DXY >= 105"
+      "DXY >= 105",
+      "DXY 20D 상승"
     ],
     "judgement": {
-      "level": "caution",
-      "label": "주의",
-      "action": "분할매수 / 추격 자제",
-      "summary": "일부 거시 부담이 존재합니다. 한 번에 진입하기보다 분할매수하고 급등 구간 추격은 자제할 환경입니다.",
+      "level": "defensive",
+      "label": "경계",
+      "action": "신규매수 축소",
+      "summary": "여러 거시 위험 신호가 겹쳐 있습니다. 추격매수보다 신규매수 속도를 낮추는 편이 유리한 환경입니다.",
       "reasons": [
         "10Y >= 5%",
-        "DXY >= 105"
+        "DXY >= 105",
+        "DXY 20D 상승"
       ]
     },
     "signal_note": "Rule-based market context and action guide; not individualized investment advice",
@@ -55,43 +57,13 @@
     "qqq": {
       "symbol": "QQQ",
       "proxy": "Nasdaq-100",
-      "forward_pe": 22.24,
-      "forward_pe_as_of": "2026-12-23",
+      "forward_pe": 22.6,
+      "forward_pe_as_of": "2026-12-24",
       "forward_pe_source": "Nasdaq-100 consensus Forward P/E (History of Market)",
-      "earnings_yield": 4.4964,
-      "spread_vs_10y": -0.5316,
-      "zscore_5y": -0.4606,
-      "zscore_observations": 409,
-      "bond_signal": "caution",
-      "history_signal": "neutral",
-      "judgement": {
-        "level": "caution",
-        "label": "주의",
-        "action": "소액 분할매수 / 추격 자제",
-        "summary": "매수는 가능하지만 안전마진이 크지 않습니다. 급등 추격보다 소액 분할 접근이 적합한 구간입니다.",
-        "decision_score": 5,
-        "market_score": 4,
-        "valuation_score": 1,
-        "reasons": [
-          "시장 스트레스 4점 (caution)",
-          "채권 대비: 밸류에이션 부담",
-          "과거 대비: 중립 밸류에이션",
-          "10Y >= 5%",
-          "DXY >= 105"
-        ],
-        "note": "규칙 기반 참고 판단이며 개인별 매수/매도 추천이 아닙니다."
-      }
-    },
-    "voo": {
-      "symbol": "VOO",
-      "proxy": "S&P 500",
-      "forward_pe": 23.41,
-      "forward_pe_as_of": "2026-12-23",
-      "forward_pe_source": "S&P 500 consensus Forward P/E (History of Market)",
-      "earnings_yield": 4.2717,
-      "spread_vs_10y": -0.7563,
-      "zscore_5y": -1.1708,
-      "zscore_observations": 454,
+      "earnings_yield": 4.4248,
+      "spread_vs_10y": -0.6032,
+      "zscore_5y": -0.5357,
+      "zscore_observations": 410,
       "bond_signal": "caution",
       "history_signal": "caution",
       "judgement": {
@@ -99,15 +71,47 @@
         "label": "경계",
         "action": "신규매수 축소",
         "summary": "시장 환경 또는 밸류에이션 부담이 높습니다. 기존 적립은 유지하더라도 신규매수 속도를 낮출 구간입니다.",
-        "decision_score": 6,
-        "market_score": 4,
+        "decision_score": 7,
+        "market_score": 5,
         "valuation_score": 2,
         "reasons": [
-          "시장 스트레스 4점 (caution)",
+          "시장 스트레스 5점 (caution)",
           "채권 대비: 밸류에이션 부담",
           "과거 대비: 밸류에이션 부담",
           "10Y >= 5%",
-          "DXY >= 105"
+          "DXY >= 105",
+          "DXY 20D 상승"
+        ],
+        "note": "규칙 기반 참고 판단이며 개인별 매수/매도 추천이 아닙니다."
+      }
+    },
+    "voo": {
+      "symbol": "VOO",
+      "proxy": "S&P 500",
+      "forward_pe": 23.7,
+      "forward_pe_as_of": "2026-12-24",
+      "forward_pe_source": "S&P 500 consensus Forward P/E (History of Market)",
+      "earnings_yield": 4.2194,
+      "spread_vs_10y": -0.8086,
+      "zscore_5y": -1.2178,
+      "zscore_observations": 455,
+      "bond_signal": "caution",
+      "history_signal": "caution",
+      "judgement": {
+        "level": "defensive",
+        "label": "경계",
+        "action": "신규매수 축소",
+        "summary": "시장 환경 또는 밸류에이션 부담이 높습니다. 기존 적립은 유지하더라도 신규매수 속도를 낮출 구간입니다.",
+        "decision_score": 7,
+        "market_score": 5,
+        "valuation_score": 2,
+        "reasons": [
+          "시장 스트레스 5점 (caution)",
+          "채권 대비: 밸류에이션 부담",
+          "과거 대비: 밸류에이션 부담",
+          "10Y >= 5%",
+          "DXY >= 105",
+          "DXY 20D 상승"
         ],
         "note": "규칙 기반 참고 판단이며 개인별 매수/매도 추천이 아닙니다."
       }
