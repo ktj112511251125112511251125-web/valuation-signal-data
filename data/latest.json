@@ -1,12 +1,12 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-12-26T02:24:56.462902+00:00",
+  "updated_at": "2026-12-26T19:43:48.370649+00:00",
   "rates": {
     "us10y": 5.028,
     "us10y_as_of": "2026-12-24",
     "fed_funds_lower": 4.0,
     "fed_funds_upper": 4.25,
-    "fed_funds_as_of": "2026-12-25",
+    "fed_funds_as_of": "2026-12-26",
     "sources": {
       "us10y": "Yahoo Finance ^TNX",
       "fed_funds": "FRED DFEDTARL / DFEDTARU"
@@ -57,13 +57,13 @@
     "qqq": {
       "symbol": "QQQ",
       "proxy": "Nasdaq-100",
-      "forward_pe": 22.55,
-      "forward_pe_as_of": "2026-12-25",
+      "forward_pe": 22.59,
+      "forward_pe_as_of": "2026-12-26",
       "forward_pe_source": "Nasdaq-100 consensus Forward P/E (History of Market)",
-      "earnings_yield": 4.4346,
-      "spread_vs_10y": -0.5934,
-      "zscore_5y": -0.5268,
-      "zscore_observations": 411,
+      "earnings_yield": 4.4267,
+      "spread_vs_10y": -0.6013,
+      "zscore_5y": -0.5335,
+      "zscore_observations": 412,
       "bond_signal": "caution",
       "history_signal": "caution",
       "judgement": {
@@ -88,13 +88,13 @@
     "voo": {
       "symbol": "VOO",
       "proxy": "S&P 500",
-      "forward_pe": 23.84,
-      "forward_pe_as_of": "2026-12-25",
+      "forward_pe": 23.86,
+      "forward_pe_as_of": "2026-12-26",
       "forward_pe_source": "S&P 500 consensus Forward P/E (History of Market)",
-      "earnings_yield": 4.1946,
-      "spread_vs_10y": -0.8334,
-      "zscore_5y": -1.2408,
-      "zscore_observations": 456,
+      "earnings_yield": 4.1911,
+      "spread_vs_10y": -0.8369,
+      "zscore_5y": -1.2455,
+      "zscore_observations": 457,
       "bond_signal": "caution",
       "history_signal": "caution",
       "judgement": {
